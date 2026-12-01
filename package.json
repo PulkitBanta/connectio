@@ -65,7 +65,7 @@
   },
   "dependencies": {
     "express": "^5.2.1",
-    "http-proxy-middleware": "^4.2.0",
+    "http-proxy-middleware": "^4.2.2",
     "lucide": "^1.52.0"
   }
 }
